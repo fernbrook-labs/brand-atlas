@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOMA Atelier｜住宅・店舗・宿泊施設の建築設計</title>
+  <meta name="description" content="光と暮らす、余白をつくる。NOMA Atelierは住宅・店舗・宿泊施設の設計を手がける建築設計事務所です。">
+  <link rel="icon" href="assets/hero.webp">
+  <link rel="preload" href="assets/cormorant.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="atelier.css">
+  <script src="atelier.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header>
+    <a class="brand" href="#top" lang="en">NOMA Atelier<small>Architecture</small></a>
+    <button class="menu" aria-controls="nav" aria-expanded="false">メニュー <img src="assets/list.svg" alt=""></button>
+    <nav id="nav" aria-label="メイン">
+      <a href="#studio">私たちについて</a><a href="#projects">プロジェクト</a><a href="#process">設計の流れ</a><button data-info="news">お知らせ</button>
+      <a class="outline" href="#contact">ご相談 <img src="assets/arrow-right.svg" alt=""></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="代表作品" aria-roledescription="スライドショー">
+      <img class="scene" src="assets/hero.webp" alt="紅葉の中庭を望む吹き抜け。壁に木漏れ日が映り、木の椅子に夕日が差し込む" fetchpriority="high">
+      <div class="hero-copy">
+        <h1 lang="en">Rooms for light.</h1>
+        <p>光と暮らす、余白をつくる。</p>
+      </div>
+      <div class="slider">
+        <div class="steps">
+          <button class="prev" aria-label="前の作品"><img src="assets/chevron-left.svg" alt=""></button>
+          <span class="counter" aria-live="polite" aria-atomic="true">01 / 03<span class="sr"> 中庭の家</span></span>
+          <button class="next" aria-label="次の作品"><img src="assets/chevron-right.svg" alt=""></button>
+        </div>
+        <div class="marks" aria-hidden="true"><i class="active"></i><i></i><i></i></div>
+      </div>
+    </section>
+    <section class="studio" id="studio">
+      <h2>光を、建築の主役に。</h2>
+      <p>NOMA Atelierは、住宅・店舗・宿泊施設を手がける建築設計事務所です。<br>光、素材、空気、そして人の時間。<br>それらが静かに調和する、豊かな場をつくります。</p>
+      <button class="more" data-info="studio">私たちについて <img src="assets/arrow-right.svg" alt=""></button>
+    </section>
+    <section id="projects" aria-label="用途別の設計事例">
+      <button data-info="home"><img src="assets/home.webp" alt="庭に開いた食卓"><span>住宅</span></button>
+      <button data-info="shop"><img src="assets/shop.webp" alt="焼き物を並べた石のカウンター"><span>店舗</span></button>
+      <button data-info="inn"><img src="assets/inn.webp" alt="朝もやに包まれた湖を望む客室"><span>宿泊施設</span></button>
+    </section>
+    <section id="process">
+      <p class="eyebrow" lang="en">Our Process</p>
+      <h2>光のある場ができるまで。</h2>
+      <img class="plan" src="assets/plan.webp" alt="中庭の木を挟んで平屋と二階建ての空間がつながる建物の断面イメージ">
+      <ol>
+        <li><h3>対話</h3><p>想いやご条件を丁寧に伺い、<br>場の可能性を見つけます。</p></li>
+        <li><h3>設計</h3><p>光・動線・素材を検討し、<br>空間の骨格を描きます。</p></li>
+        <li><h3>監理</h3><p>設計の意図を現場に伝え、<br>品質を確かめます。</p></li>
+        <li><h3>竣工・その先へ</h3><p>建物の完成後も、<br>長く寄り添います。</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <section id="contact">
+      <h2 class="brand" lang="en">NOMA Atelier<small>Architecture</small></h2>
+      <button class="outline" data-info="contact">設計のご相談 <img src="assets/arrow-right.svg" alt=""></button>
+    </section>
+    <div class="foot">
+      <div class="address"><strong>NOMA Atelier</strong><br>建築設計事務所　東京<br>studio@noma-atelier.example（デモ）</div>
+      <nav aria-label="フッター"><a href="#studio">私たちについて</a><a href="#projects">プロジェクト</a><a href="#process">設計の流れ</a><button data-info="news">お知らせ</button></nav>
+      <div class="shortcuts"><button data-info="contact" aria-label="お問い合わせ"><img src="assets/envelope.svg" alt=""></button><a href="#top" aria-label="ページの先頭へ"><img src="assets/arrow-up.svg" alt=""></a></div>
+    </div>
+    <div class="legal"><small>© 2026 NOMA Atelier.　架空の設計事務所のデモサイトです。</small><div><button data-info="privacy">プライバシーポリシー</button><button data-info="terms">サイト利用規約</button></div></div>
+  </footer>
+  <dialog aria-labelledby="detail-title">
+    <form method="dialog"><button class="close" aria-label="閉じる" autofocus><img src="assets/x-lg.svg" alt=""></button></form>
+    <div class="detail"></div>
+  </dialog>
+  <template id="news"><h2>お知らせ</h2><h3>設計相談の受付について</h3><p>計画地が決まる前からご相談を承ります。住宅、店舗、宿泊施設の新築や改修について、ご希望の規模や時期をお聞かせください。</p></template>
+  <template id="office"><h2>私たちについて</h2><p>東京を拠点に、住宅、店舗、宿泊施設を設計しています。最初に敷地を歩き、朝と夕方で光がどこに落ちるか、窓の向こうにどんな風景が残るかを読み取ります。</p><p>模型で軒の深さを確かめ、素材の見本を現地の光にかざします。暮らしの中で季節の違いにふと気づく、そんな場所を目指しています。</p></template>
+  <template id="home"><h2>中庭の家</h2><p>住宅　／　鎌倉</p><img src="assets/home.webp" alt="中庭に開く食卓"><p>朝は食卓に、夕方は吹き抜けの壁に光が届くよう、庭を囲む二つの居場所を設計しました。深い軒が夏の日差しを和らげ、冬には低い光が床の奥まで届きます。</p><img src="assets/hero.webp" alt="中庭に面した吹き抜けの居間"></template>
+  <template id="shop"><h2>器の店</h2><p>店舗　／　京都</p><img src="assets/shop.webp" alt="土壁を背景にした器の棚と石のカウンター"><p>釉薬の色を自然光で確かめられるよう、通りに面した窓のそばに石の台を置きました。奥の棚には柔らかな間接照明を仕込み、器の輪郭を浮かび上がらせています。</p></template>
+  <template id="inn"><h2>湖畔の宿</h2><p>宿泊施設　／　奥日光</p><img src="assets/inn.webp" alt="湖面の朝もやを眺める客室"><p>ベッドに腰掛けた目線に湖面が広がるよう、窓の高さと家具の位置を決めました。天井に張った木が水面からの反射光を受け、朝の移ろいを室内に映します。</p></template>
+  <template id="consult"><h2>設計のご相談</h2><p>計画地、ご希望の用途、時期やご予算など、決まっている範囲でお聞かせください。</p><p>このサイトは架空の設計事務所のデモです。以下のボタンでメールアプリに下書きを開きます。宛先は例示用で、実際の相談は受け付けていません。</p><p>studio@noma-atelier.example</p><a class="outline" href="mailto:studio@noma-atelier.example?subject=設計のご相談&amp;body=計画地：%0D%0A用途：%0D%0Aご希望の時期：%0D%0Aご予算：%0D%0Aご相談内容：">メールの下書きを開く <img src="assets/arrow-right.svg" alt=""></a></template>
+  <template id="privacy"><h2>プライバシーポリシー</h2><p>このデモページには個人情報を収集するフォームやアクセス解析を設置していません。メールの下書きはお使いのメールアプリで開きます。個人情報の入力や送信はお控えください。</p></template>
+  <template id="terms"><h2>サイト利用規約</h2><p>このサイトはデザイン検証のための架空の事務所紹介です。掲載作品、所在地、連絡先は架空で、写真と断面図は生成したイメージです。図面は実際の設計・施工には利用できません。</p></template>
+</body>
+</html>
